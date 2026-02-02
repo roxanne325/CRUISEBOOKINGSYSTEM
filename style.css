@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: url("../images/cruise.jpg") no-repeat center center/cover;
+    height: 100vh;
+}
+
+.container {
+    width: 400px;
+    background: rgba(0,0,0,0.55);
+    padding: 30px;
+    border-radius: 15px;
+    color: white;
+    margin: auto;
+    margin-top: 80px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 20px;
+    border: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    border: none;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+a {
+    color: #00f2fe;
+    text-decoration: none;
+}
+
+.navbar {
+    background: rgba(0,0,0,0.6);
+    padding: 15px;
+    color: white;
+}
+
+.navbar a {
+    margin-right: 20px;
+    color: white;
+    text-decoration: none;
+}
